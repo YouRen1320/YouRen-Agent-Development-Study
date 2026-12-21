@@ -1,0 +1,4 @@
+# 只在运行 hello_api.py 时需要。第 1～7 课使用 Python 标准库。
+fastapi==0.168.2
+pydantic==2.14.4
+uvicorn==0.58.0
