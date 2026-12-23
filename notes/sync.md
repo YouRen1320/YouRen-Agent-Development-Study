@@ -4,11 +4,11 @@
 
 ## 第一次在新电脑学习
 
-先准备 Git 和 Python，推荐 Python 3.12 或 3.13。下文以 macOS 为例，Windows 可把 `python3` 换成 `py`，已激活虚拟环境时可用 `python`。下面的克隆命令适合配好 GitHub SSH 的电脑，也可以用 [仓库页面](https://github.com/YouRen1320/YouRen-Agent-Development-Study) 提供的 HTTPS 地址。
+先准备 Git 和 Python，推荐 Python 3.12 或 3.13。下文以 macOS 为例，Windows 可把 `python3` 换成 `py`，已激活虚拟环境时可用 `python`。下面的克隆命令适合配好 GitHub SSH 的电脑，也可以用 [仓库页面](https://github.com/YouRen1320/agent-dev-notes) 提供的 HTTPS 地址。
 
 ```bash
-git clone git@github.com:YouRen1320/YouRen-Agent-Development-Study.git
-cd YouRen-Agent-Development-Study
+git clone git@github.com:YouRen1320/agent-dev-notes.git
+cd agent-dev-notes
 git remote -v
 python3 --version
 python3 lesson_06.py
